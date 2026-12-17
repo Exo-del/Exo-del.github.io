@@ -1,14 +1,34 @@
-# Mohamed Alouhmy — portfolio
+# Mohamed Alouhmy — Portfolio
 
-Personal site hosted on GitHub Pages: <https://exo-del.github.io/>
+> Personal portfolio of Mohamed Alouhmy (Exo-del): biology student at FSAC Casablanca, editor and publisher of SiliconPost, and builder of Python, machine-learning and local-AI projects.
 
-- **Public projects:** SeedBrain-CRS, fsac-wrapper, GitHub profile repository.
-- **Sites:** SiliconPost, SiliconPost Shop, RSS, weekly briefing, LinkedIn, ORCID.
+## Who
 
-## Stack
+Mohamed Alouhmy is a biology undergraduate at the Faculté des Sciences Aïn Chock (FSAC) in Casablanca, Morocco. He publishes SiliconPost, an independent technology publication, and builds open-source tools that use real data and local language models.
 
-Plain HTML, CSS and JavaScript — no build step, no dependencies. Black canvas with a phosphor-green
-signal colour, hairline rules and a monospace grid.
+## Selected work
+
+- [SeedBrain-CRS](https://github.com/Exo-del/SeedBrain-CRS): crop-recommendation desktop app with XGBoost trained on 2,900 FAO soil and climate samples across 29 crops (83% accuracy), plus offline explanations through llama.cpp.
+- [fsac-wrapper](https://github.com/Exo-del/fsac-wrapper): FastAPI and vanilla JavaScript local mirror of the FSAC faculty website, with live announcements, department pages, statistics and attachments.
+- [SiliconPost](https://siliconpost.tech/): independent, non-monetized technology publication covering AI, hardware and software. Every claim links to a primary source.
+- [SiliconPost Shop](https://siliconpost.tech/shop/): static price-comparison pages for tracked hardware, with affiliate links disclosed and no invented prices.
+- [GitHub profile](https://github.com/Exo-del): public repositories, releases and profile README.
+
+## Profiles
+
+- GitHub: <https://github.com/Exo-del>
+- LinkedIn: <https://www.linkedin.com/in/mohamed-alouhmy-20a148266/>
+- ORCID: <https://orcid.org/0009-0000-4305-4154>
+- Weekly briefing: <https://buttondown.com/alouhmi_was_lost>
+
+## This site
+
+Static HTML, CSS and JavaScript — no build step and no dependencies. Black canvas, phosphor-green signal, hairline rules and a monospace grid.
+
+- Homepage: <https://exo-del.github.io/>
+- Sitemap: <https://exo-del.github.io/sitemap.xml>
+- Structured data: `ProfilePage`, `Person` and `WebSite` JSON-LD
+- Social preview: 1200×630 `og-image.png`
 
 ## Local preview
 
@@ -16,6 +36,12 @@ signal colour, hairline rules and a monospace grid.
 python3 -m http.server 8080 --bind 127.0.0.1 --directory .
 ```
 
+Then open <http://127.0.0.1:8080/>.
+
 ## Deploy
 
-Push to `main`; GitHub Pages serves the repository root.
+Push to `main`; GitHub Pages serves the repository root. `.nojekyll` keeps the site served as static files.
+
+## License
+
+MIT — see [LICENSE](LICENSE).

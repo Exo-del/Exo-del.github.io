@@ -8,17 +8,107 @@
       name="description"
       content="Portfolio of Mohamed Alouhmy: editor and publisher of SiliconPost, biology student at FSAC, and builder of Python and local-AI projects."
     />
+    <meta name="author" content="Mohamed Alouhmy" />
+    <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#000000" />
     <meta name="color-scheme" content="dark" />
+    <link rel="canonical" href="https://exo-del.github.io/" />
     <link rel="stylesheet" href="/style.css" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <meta property="og:site_name" content="Mohamed Alouhmy — Portfolio" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:type" content="profile" />
+    <meta property="profile:first_name" content="Mohamed" />
+    <meta property="profile:last_name" content="Alouhmy" />
+    <meta property="profile:username" content="Exo-del" />
     <meta property="og:title" content="Mohamed Alouhmy — Biology × ML Builder" />
     <meta
       property="og:description"
-      content="Public projects and sites by Mohamed Alouhmy: SiliconPost, SiliconPost Shop, SeedBrain-CRS and fsac-wrapper."
+      content="Portfolio of Mohamed Alouhmy: editor and publisher of SiliconPost, biology student at FSAC, and builder of Python and local-AI projects."
     />
-    <meta property="og:type" content="website" />
     <meta property="og:url" content="https://exo-del.github.io/" />
+    <meta property="og:image" content="https://exo-del.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Mohamed Alouhmy — Biology × ML Builder. Editor of SiliconPost, Python and local-AI projects."
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mohamed Alouhmy — Biology × ML Builder" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Mohamed Alouhmy: editor and publisher of SiliconPost, biology student at FSAC, and builder of Python and local-AI projects."
+    />
+    <meta name="twitter:image" content="https://exo-del.github.io/og-image.png" />
+    <meta
+      name="twitter:image:alt"
+      content="Mohamed Alouhmy — Biology × ML Builder. Editor of SiliconPost, Python and local-AI projects."
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://exo-del.github.io/#website",
+            "url": "https://exo-del.github.io/",
+            "name": "Mohamed Alouhmy — Portfolio",
+            "description": "Portfolio of Mohamed Alouhmy: editor and publisher of SiliconPost, biology student at FSAC, and builder of Python and local-AI projects.",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://exo-del.github.io/#person" }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://exo-del.github.io/#webpage",
+            "url": "https://exo-del.github.io/",
+            "name": "Mohamed Alouhmy — Biology × ML Builder",
+            "description": "Portfolio of Mohamed Alouhmy: editor and publisher of SiliconPost, biology student at FSAC, and builder of Python and local-AI projects.",
+            "isPartOf": { "@id": "https://exo-del.github.io/#website" },
+            "mainEntity": { "@id": "https://exo-del.github.io/#person" },
+            "inLanguage": "en"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://exo-del.github.io/#person",
+            "name": "Mohamed Alouhmy",
+            "alternateName": "Exo-del",
+            "url": "https://exo-del.github.io/",
+            "jobTitle": "Editor and Publisher, SiliconPost",
+            "description": "Biology student at FSAC in Casablanca, editor and publisher of SiliconPost, and builder of Python, machine-learning and local-AI projects.",
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "Faculté des Sciences Aïn Chock (FSAC), Hassan II University of Casablanca"
+            },
+            "knowsAbout": [
+              "Machine learning",
+              "Python",
+              "Local large language models",
+              "XGBoost",
+              "FastAPI",
+              "Biology",
+              "Bioinformatics",
+              "Technology journalism"
+            ],
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Casablanca",
+              "addressCountry": "MA"
+            },
+            "sameAs": [
+              "https://github.com/Exo-del",
+              "https://www.linkedin.com/in/mohamed-alouhmy-20a148266/",
+              "https://orcid.org/0009-0000-4305-4154",
+              "https://siliconpost.tech/"
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -35,6 +125,13 @@
           Editor & publisher of <strong>SiliconPost</strong> · Biology student at FSAC · Python and
           local-AI builder
         </p>
+        <p class="hero__lead">
+          I'm Mohamed Alouhmy, a biology student at FSAC in Casablanca and a self-taught Python and
+          machine-learning builder. I publish SiliconPost, an independent technology publication, and
+          build tools that run on real data: crop recommendation with XGBoost, a FastAPI wrapper for
+          my university's public faculty site, and local language-model pipelines on everyday
+          hardware.
+        </p>
         <p class="hero__meta">
           <span>Casablanca, Morocco</span>
           <span class="sep" aria-hidden="true">/</span>
@@ -45,15 +142,65 @@
         <div class="hero__actions">
           <a class="btn btn--solid" href="#projects">Public projects</a>
           <a class="btn" href="#sites">Sites & profiles</a>
+          <a class="btn" href="#contact">Work with me</a>
         </div>
       </div>
     </header>
 
     <main id="main">
+      <section class="section" id="results" aria-labelledby="results-title">
+        <div class="section__head">
+          <h2 class="section__title" id="results-title">
+            <span class="prompt" aria-hidden="true">$</span> cat results.txt
+          </h2>
+          <p class="section__note">Measured outcomes and shipped work, not slideware.</p>
+        </div>
+
+        <ul class="proof">
+          <li class="proof__item">
+            <h3 class="proof__heading">SeedBrain-CRS — 83% accuracy across 29 crops</h3>
+            <p>
+              A crop-recommendation desktop app built on real FAO soil and climate records: 2,900
+              training samples, 29 crops, 83% model accuracy, a CustomTkinter interface, and offline
+              explanations served by a local GGUF model through llama.cpp. Shipped as an
+              MIT-licensed Python project with Docker and release builds.
+            </p>
+          </li>
+          <li class="proof__item">
+            <h3 class="proof__heading">fsac-wrapper — a working mirror of a faculty portal</h3>
+            <p>
+              A FastAPI backend and vanilla JavaScript interface that re-presents live public data
+              from the FSAC faculty website: announcements, department pages, statistics and
+              attachments, fetched on demand and cached politely. Covered by nine smoke tests and
+              documented as an unofficial hobby project.
+            </p>
+          </li>
+          <li class="proof__item">
+            <h3 class="proof__heading">SiliconPost — 57 sourced articles and counting</h3>
+            <p>
+              An independent, non-monetized technology publication covering AI, hardware, software
+              and practical explainers. Every claim links to a primary source, vendor claims are
+              labelled as claims, and corrections are handled in public through the editorial
+              standards page.
+            </p>
+          </li>
+          <li class="proof__item">
+            <h3 class="proof__heading">SiliconPost Shop — price checks without invented numbers</h3>
+            <p>
+              Static product pages that compare retailers for tracked laptops, GPUs, phones and
+              accessories. Prices are checked by hand and omitted when a retailer does not allow
+              them to be shown; there is no cart, no checkout and no made-up discount.
+            </p>
+          </li>
+        </ul>
+      </section>
+
       <section class="section" id="projects" aria-labelledby="projects-title">
         <div class="section__head">
-          <h2 class="section__title" id="projects-title"><span class="prompt">$</span> ls ~/public</h2>
-          <p class="section__note">Repositories that are public on GitHub.</p>
+          <h2 class="section__title" id="projects-title">
+            <span class="prompt" aria-hidden="true">$</span> Public projects
+          </h2>
+          <p class="section__note">Open-source repositories public on GitHub.</p>
         </div>
 
         <ul class="cards">
@@ -65,9 +212,10 @@
               <span class="tag tag--star" aria-label="1 star">★ 1</span>
             </div>
             <p class="card__desc">
-              AI-powered crop-recommendation desktop app. XGBoost trained on real FAO soil and
-              climate data (2,900 samples, 29 crops, 83% accuracy), CustomTkinter interface, and
-              offline explanations served by a local GGUF model through llama.cpp.
+              AI-powered crop-recommendation desktop app. XGBoost is trained on real FAO soil and
+              climate data (2,900 samples, 29 crops, 83% accuracy), paired with a CustomTkinter
+              interface and offline explanations served by a local GGUF model through llama.cpp. The
+              repository includes Docker support, release builds and tests.
             </p>
             <ul class="card__meta">
               <li><span class="key">lang</span> Python · Jupyter</li>
@@ -87,9 +235,10 @@
               <span class="tag tag--star" aria-label="1 star">★ 1</span>
             </div>
             <p class="card__desc">
-              Unofficial local wrapper around the FSAC faculty website: FastAPI backend, vanilla
-              JavaScript academic UI, live faculty data, static course pages and a media proxy —
-              built to run on localhost instead of scraping the portal.
+              Unofficial local wrapper around the FSAC faculty website: a FastAPI backend and
+              vanilla JavaScript academic UI with live faculty data, static course pages and a media
+              proxy. Built to run on localhost instead of scraping the portal, with polite caching
+              and a clear disclaimer that it is not an official service.
             </p>
             <ul class="card__meta">
               <li><span class="key">lang</span> Python</li>
@@ -109,7 +258,8 @@
             </div>
             <p class="card__desc">
               The GitHub profile repository: biology undergraduate, Python builder, real data over
-              toy datasets — with the writing and the ORCID record linked in one place.
+              toy datasets — with writing, projects and the ORCID record linked in one place. It is
+              the quickest overview of what I am building and who I am open to working with.
             </p>
             <ul class="card__meta">
               <li><span class="key">lang</span> Markdown</li>
@@ -125,8 +275,10 @@
 
       <section class="section" id="sites" aria-labelledby="sites-title">
         <div class="section__head">
-          <h2 class="section__title" id="sites-title"><span class="prompt">$</span> cat /etc/links</h2>
-          <p class="section__note">Sites and profiles I maintain.</p>
+          <h2 class="section__title" id="sites-title">
+            <span class="prompt" aria-hidden="true">$</span> Sites and profiles
+          </h2>
+          <p class="section__note">Publications, shops and profiles I maintain.</p>
         </div>
 
         <ul class="links">
@@ -138,8 +290,8 @@
           </li>
           <li class="link-row">
             <span class="link-row__kind">shop</span>
-            <a class="link-row__name" href="https://siliconpost-shop.pages.dev">SiliconPost Shop</a>
-            <span class="link-row__desc">Standalone gear shop — curated hardware, affiliate links disclosed, no ads on the blog.</span>
+            <a class="link-row__name" href="https://siliconpost.tech/shop/">SiliconPost Shop</a>
+            <span class="link-row__desc">Price comparisons for tracked hardware, with affiliate links disclosed and no ads on the blog.</span>
             <span class="link-row__arrow" aria-hidden="true">↗</span>
           </li>
           <li class="link-row">
@@ -166,13 +318,21 @@
             <span class="link-row__desc">Professional profile and contact details.</span>
             <span class="link-row__arrow" aria-hidden="true">↗</span>
           </li>
+          <li class="link-row">
+            <span class="link-row__kind">record</span>
+            <a class="link-row__name" href="https://orcid.org/0009-0000-4305-4154">ORCID</a>
+            <span class="link-row__desc">Researcher record and academic identity.</span>
+            <span class="link-row__arrow" aria-hidden="true">↗</span>
+          </li>
         </ul>
       </section>
 
       <section class="section" id="now" aria-labelledby="now-title">
         <div class="section__head">
-          <h2 class="section__title" id="now-title"><span class="prompt">$</span> cat now.md</h2>
-          <p class="section__note">What I am working on right now.</p>
+          <h2 class="section__title" id="now-title">
+            <span class="prompt" aria-hidden="true">$</span> What I'm working on now
+          </h2>
+          <p class="section__note">Current focus, updated by hand.</p>
         </div>
         <ul class="now">
           <li>
@@ -192,6 +352,27 @@
             <span>Real datasets over toy examples; measure it, then ship it.</span>
           </li>
         </ul>
+      </section>
+
+      <section class="section section--last" id="contact" aria-labelledby="contact-title">
+        <div class="section__head">
+          <h2 class="section__title" id="contact-title">
+            <span class="prompt" aria-hidden="true">$</span> Work with me
+          </h2>
+          <p class="section__note">Open to collaborations and interesting problems.</p>
+        </div>
+        <p class="contact__copy">
+          I'm open to collaborations in machine learning, bioinformatics, local-first AI and science
+          communication. If you have a dataset that deserves a real model, a tool that should run
+          offline, or a technical story that needs careful sourcing, email is the fastest way to
+          reach me. I usually reply within a few days.
+        </p>
+        <p class="contact__actions">
+          <a class="btn btn--solid" href="mailto:louhmiwaslost@gmail.com">Email Mohamed</a>
+          <a class="btn" href="https://www.linkedin.com/in/mohamed-alouhmy-20a148266/">LinkedIn</a>
+          <a class="btn" href="https://github.com/Exo-del">GitHub</a>
+          <a class="btn" href="https://orcid.org/0009-0000-4305-4154">ORCID</a>
+        </p>
       </section>
     </main>
 

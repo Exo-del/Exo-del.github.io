@@ -503,3 +503,60 @@ main {
     transform: none;
   }
 }
+
+/* Lead, proof and contact ------------------------------------------------ */
+
+.hero__lead {
+  max-width: 46rem;
+  margin: 1rem 0 0;
+  color: var(--ink-dim);
+  font-size: 1rem;
+}
+
+.proof {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.proof__item {
+  padding: 1.25rem 1.4rem 1.25rem 1.5rem;
+  border: 1px solid var(--line);
+  border-left: 2px solid var(--green);
+  background: var(--panel);
+}
+
+.proof__heading {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.proof__item p {
+  margin: 0.55rem 0 0;
+  max-width: 62ch;
+  color: var(--ink-dim);
+  font-size: 0.93rem;
+}
+
+.section--last {
+  border-bottom: 0;
+}
+
+.contact__copy {
+  max-width: 60ch;
+  margin: 0;
+  color: var(--ink-dim);
+  font-size: 0.98rem;
+}
+
+.contact__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.5rem 0 0;
+}

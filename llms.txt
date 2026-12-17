@@ -1,0 +1,29 @@
+> **TL;DR:** Portfolio of Mohamed Alouhmy (Exo-del), a biology student at FSAC Casablanca, editor and publisher of SiliconPost, and builder of Python, machine-learning and local-AI projects.
+
+# Mohamed Alouhmy — Portfolio (exo-del.github.io)
+
+Static personal site for Mohamed Alouhmy, published with GitHub Pages.
+
+## Primary pages
+
+- [Homepage](https://exo-del.github.io/): bio, proof of work, public projects, sites, current focus and contact.
+- [SiliconPost](https://siliconpost.tech/): independent technology publication covering AI, hardware, software and practical explainers.
+- [SiliconPost Shop](https://siliconpost.tech/shop/): static price comparisons with affiliate links disclosed.
+- [GitHub profile](https://github.com/Exo-del): public repositories including SeedBrain-CRS and fsac-wrapper.
+
+## Key facts
+
+- Name: Mohamed Alouhmy (GitHub: Exo-del)
+- Location: Casablanca, Morocco
+- Roles: Editor and publisher of SiliconPost; biology student at FSAC; Python and local-AI builder
+- SeedBrain-CRS: XGBoost crop recommendation, 2,900 samples, 29 crops, 83% accuracy
+- fsac-wrapper: FastAPI and vanilla JavaScript mirror of the FSAC faculty website
+- Contact: louhmiwaslost@gmail.com
+
+## Links
+
+- [GitHub](https://github.com/Exo-del)
+- [LinkedIn](https://www.linkedin.com/in/mohamed-alouhmy-20a148266/)
+- [ORCID](https://orcid.org/0009-0000-4305-4154)
+- [Weekly briefing](https://buttondown.com/alouhmi_was_lost)
+- [Sitemap](https://exo-del.github.io/sitemap.xml)
