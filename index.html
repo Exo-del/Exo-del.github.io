@@ -129,8 +129,8 @@
           I'm Mohamed Alouhmy, a biology student at FSAC in Casablanca and a self-taught Python and
           machine-learning builder. I publish SiliconPost, an independent technology publication, and
           build tools that run on real data: crop recommendation with XGBoost, a FastAPI wrapper for
-          my university's public faculty site, and local language-model pipelines on everyday
-          hardware.
+          my university's public faculty site, an evolving-agent simulation with spiking neural
+          networks, and local language-model pipelines on everyday hardware.
         </p>
         <p class="hero__meta">
           <span>Casablanca, Morocco</span>
@@ -173,6 +173,17 @@
               from the FSAC faculty website: announcements, department pages, statistics and
               attachments, fetched on demand and cached politely. Covered by nine smoke tests and
               documented as an unofficial hobby project.
+            </p>
+          </li>
+          <li class="proof__item">
+            <h3 class="proof__heading">neuro-evo-sim — 19 findings from 16-seed, 10,000-tick runs</h3>
+            <p>
+              A neuroevolution ecosystem where agents with LIF spiking brains forage, mate and die
+              on a 100×100 torus, and where neuron counts and vision/smell ranges are heritable and
+              paid for by metabolic upkeep. Paired ablations show the fittest individuals run on
+              direct input→output reflexes with no active hidden neurons, while global "chaos"
+              sensing keeps more neurons spiking yet cuts matured recruits by roughly 9%. MIT
+              licensed, with a live tkinter GUI, headless benchmarks and behaviour assays.
             </p>
           </li>
           <li class="proof__item">
@@ -249,6 +260,30 @@
             </p>
           </li>
 
+          <li class="card" id="neuro-evo-sim">
+            <div class="card__head">
+              <h3 class="card__name">
+                <a href="https://github.com/Exo-del/neuro-evo-sim">neuro-evo-sim</a>
+              </h3>
+              <span class="tag tag--star" aria-label="1 star">★ 1</span>
+            </div>
+            <p class="card__desc">
+              Small-scale neuroevolution ecosystem: agents with tiny LIF spiking networks forage,
+              mate and evolve on a 100×100 torus. Hidden-neuron counts (0–12) and vision/smell
+              ranges (1–4 cells) are heritable and cost metabolic upkeep, so bigger brains and
+              longer senses have to pay for themselves. Ships with a live tkinter GUI, headless
+              mode, behaviour assays and paired multi-seed benchmarks.
+            </p>
+            <ul class="card__meta">
+              <li><span class="key">lang</span> Python</li>
+              <li><span class="key">stack</span> NumPy · LIF spiking nets · tkinter</li>
+            </ul>
+            <p class="card__links">
+              <a href="https://github.com/Exo-del/neuro-evo-sim">Repository</a>
+              <a href="https://github.com/Exo-del/neuro-evo-sim/releases/tag/v0.1.0">v0.1.0</a>
+            </p>
+          </li>
+
           <li class="card">
             <div class="card__head">
               <h3 class="card__name">
@@ -268,6 +303,29 @@
             <p class="card__links">
               <a href="https://github.com/Exo-del/Exo-del">Profile README</a>
               <a href="https://orcid.org/0009-0000-4305-4154">ORCID</a>
+            </p>
+          </li>
+
+          <li class="card">
+            <div class="card__head">
+              <h3 class="card__name">
+                <a href="https://github.com/Exo-del/Exo-del.github.io">Exo-del.github.io</a>
+              </h3>
+              <span class="tag">site</span>
+            </div>
+            <p class="card__desc">
+              This portfolio: hand-written HTML, CSS and JavaScript with no build step and no
+              dependencies, served straight from GitHub Pages. Includes ProfilePage and Person
+              JSON-LD, a sitemap, an llms.txt for machine readers, a 1200×630 social preview and
+              issue templates for content corrections.
+            </p>
+            <ul class="card__meta">
+              <li><span class="key">lang</span> HTML · CSS · JS</li>
+              <li><span class="key">stack</span> GitHub Pages · JSON-LD</li>
+            </ul>
+            <p class="card__links">
+              <a href="https://github.com/Exo-del/Exo-del.github.io">Repository</a>
+              <a href="https://exo-del.github.io/">Live site</a>
             </p>
           </li>
         </ul>

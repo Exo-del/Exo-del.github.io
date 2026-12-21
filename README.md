@@ -10,6 +10,8 @@ Mohamed Alouhmy is a biology undergraduate at the Faculté des Sciences Aïn Cho
 
 - [SeedBrain-CRS](https://github.com/Exo-del/SeedBrain-CRS): crop-recommendation desktop app with XGBoost trained on 2,900 FAO soil and climate samples across 29 crops (83% accuracy), plus offline explanations through llama.cpp.
 - [fsac-wrapper](https://github.com/Exo-del/fsac-wrapper): FastAPI and vanilla JavaScript local mirror of the FSAC faculty website, with live announcements, department pages, statistics and attachments.
+- [neuro-evo-sim](https://github.com/Exo-del/neuro-evo-sim): small-scale neuroevolution ecosystem where LIF spiking agents evolve on a 100×100 torus; hidden-neuron counts and vision/smell ranges are heritable and paid for by metabolic upkeep. Live tkinter GUI, behaviour assays and 16-seed 10,000-tick benchmarks; MIT, v0.1.0.
+- [Exo-del.github.io](https://github.com/Exo-del/Exo-del.github.io): source of this static portfolio — hand-written HTML, CSS and JS, no build step, served from GitHub Pages.
 - [SiliconPost](https://siliconpost.tech/): independent, non-monetized technology publication covering AI, hardware and software. Every claim links to a primary source.
 - [SiliconPost Shop](https://siliconpost.tech/shop/): static price-comparison pages for tracked hardware, with affiliate links disclosed and no invented prices.
 - [GitHub profile](https://github.com/Exo-del): public repositories, releases and profile README.
